@@ -4,5 +4,7 @@ TODO
 
 
 Resources
+
 1. Node.js vs PHP (http://webapplog.com/php-vs-node-js/)
+
 2. MongoDB vs MySQL (http://java.dzone.com/articles/when-use-mongodb-rather-mysql)
